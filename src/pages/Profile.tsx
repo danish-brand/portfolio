@@ -20,16 +20,23 @@ import {
   Layers,
   Globe,
 } from 'lucide-react'
-import profilePic from '../images/profile-pic.jpeg'
-import { Link } from 'react-router-dom'
-import htmlImg from '../images/icons8-html-96.png'
-import jsImg from '../images/icons8-js-96.png'
-import reactImg from '../images/icons8-react-96.png'
-import tailwindImg from '../images/icons8-tailwindcss-96.png'
-import bootstrapImg from '../images/icons8-bootstrap-96.png'
-import jqueryImg from '../images/icons8-jquery-96.png'
-import githubImg from '../images/icons8-github-logo-96.png'
-// Typewriter Hook
+import profilePic from '../images/Me.png';
+import { Link } from 'react-router-dom';
+import htmlImg from '../images/icons8-html-96.png';
+import jsImg from '../images/icons8-js-96.png';
+import reactImg from '../images/icons8-react-96.png';
+import tailwindImg from '../images/icons8-tailwindcss-96.png';
+import bootstrapImg from '../images/icons8-bootstrap-96.png';
+import jqueryImg from '../images/icons8-jquery-96.png';
+import githubImg from '../images/icons8-github-logo-96.png';
+import karigarImg from '../images/karigar.png';
+import presenceImg from '../images/presence.png';
+import dojoTestImg from '../images/dojotest.png';
+import zakatImg from '../images/zakat.png';
+import desiCookingImg from '../images/desicooking.png';
+import voiceToTextImg from '../images/voice-to-text.png';
+
+
 function useTypewriter(
   texts: string[],
   typingSpeed = 100,
@@ -130,54 +137,55 @@ const technologies = [
 
 const projects = [
   {
-    title: 'E-commerce Platform',
+    title: 'Dojo Karigar (Service Booking Platform)',
     description:
-      'A modern shopping experience built with React, Stripe, and Tailwind CSS. Features include cart management, user authentication, and payment processing.',
-    tags: ['React', 'Stripe', 'Tailwind'],
-    gradient: 'from-blue-600 to-indigo-600',
-    link: '#',
+      'A service booking platform connecting users with skilled professionals for on-demand services. Integrated Google Maps and secure Google Sign-In for a smooth user experience.',
+    tags: ['React', 'Google Maps', 'Auth'],
+    link: 'https://dojo-karigar.netlify.app/',
+    image: karigarImg,
   },
   {
-    title: 'Task Management App',
+    title: 'Dojo Presence (Attendance Management System)',
     description:
-      'Productivity tool featuring drag-and-drop task organization, categories, and progress tracking. Built with React and beautiful DnD.',
-    tags: ['React', 'DnD', 'Local Storage'],
-    gradient: 'from-emerald-500 to-teal-500',
-    link: '#',
+      'A web-based attendance management system for institutes and organizations. Features Google Sign-In with role-based access and a clean tracking dashboard.',
+    tags: ['React', 'Auth', 'Dashboard'],
+    link: 'https://dojo-presence.netlify.app/',
+    image: presenceImg,
   },
   {
-    title: 'Portfolio Website',
+    title: 'Dojo Test (Online Test Management System)',
     description:
-      'Creative personal portfolio showcasing projects and skills with smooth Framer Motion animations and responsive design.',
-    tags: ['React', 'Framer Motion', 'UI/UX'],
-    gradient: 'from-purple-600 to-pink-600',
-    link: '#',
+      'An online test management system for creating and conducting digital exams. Supports automated evaluation and real-time result tracking.',
+    tags: ['JavaScript', 'Jquery(Plugins)', 'Tailwind CSS'],
+    link: 'https://dojotest.netlify.app/',
+    image: dojoTestImg,
   },
   {
-    title: 'Weather Dashboard',
+    title: 'Voice to Text Converter',
     description:
-      'Real-time weather data visualization using OpenWeatherMap API. Displays current conditions, forecasts, and location-based data.',
-    tags: ['API', 'Chart.js', 'React'],
-    gradient: 'from-orange-500 to-red-500',
-    link: '#',
+      'A speech-to-text web app that converts real-time voice input into written text. Built using the Web Speech API with a clean, responsive interface.',
+    tags: ['JavaScript', 'Web Speech API', 'Speech Recognition'],
+    link: 'https://voice-to-text-convertor.netlify.app/',
+    image: voiceToTextImg,
   },
   {
-    title: 'Social Media App',
+    title: 'Zakat & Fitr Calculator',
     description:
-      'Connect and share with friends. Features include real-time messaging, post feeds, and user profiles.',
-    tags: ['Next.js', 'Socket.io', 'MongoDB'],
-    gradient: 'from-cyan-500 to-blue-500',
-    link: '#',
+      'An Islamic calculator to accurately compute Zakat and Fitr based on user inputs. Simple, fast, and easy-to-use interface for daily use.',
+    tags: ['JavaScript', 'Calculator', 'Islamic Site'],
+    link: 'https://zakat-fitr.netlify.app/',
+    image: zakatImg,
   },
   {
-    title: 'Fitness Tracker',
+    title: 'Desi Cooking (Recipe Platform)',
     description:
-      'Track workouts, set goals, and monitor progress with visual charts. Mobile-first design for on-the-go usage.',
-    tags: ['PWA', 'React', 'Recharts'],
-    gradient: 'from-rose-500 to-orange-500',
-    link: '#',
+      'A recipe platform featuring traditional desi dishes and food ideas. Browse step-by-step recipes with a clean and engaging UI.',
+    tags: ['HTML', 'BOOTSTRAP', 'UI'],
+    link: 'https://dev-desi-cooking.netlify.app/',
+    image: desiCookingImg,
   },
 ]
+
 export function Profile() {
   const [isPaused, setIsPaused] = useState(false)
   const mouseX = useMotionValue(0)
@@ -313,19 +321,16 @@ export function Profile() {
             {[
               {
                 icon: Github,
-                href: '#',
+                href: 'https://github.com/Qalbeabbas-12',
               },
               {
                 icon: Linkedin,
-                href: '#',
+                href: 'https://www.linkedin.com/in/qalbe-abbas-950787391',
               },
-              {
-                icon: Twitter,
-                href: '#',
-              },
+
               {
                 icon: Mail,
-                href: 'mailto:hello@example.com',
+                href: 'mailto:qalb.abbas2399@gmail.com',
               },
             ].map((social, index) => (
               <motion.a
@@ -377,10 +382,8 @@ export function Profile() {
                     className="w-full h-full object-cover rounded-full ring-2 ring-cyan-400/40"
                   />
                 </span>
-
               </div>
             </div>
-
             <motion.div
               animate={{
                 y: [0, -10, 0],
@@ -542,55 +545,35 @@ export function Profile() {
               }}
               className="group bg-[#111] rounded-2xl border border-white/5 overflow-hidden hover:border-white/10 transition-all hover:shadow-2xl hover:shadow-blue-900/10"
             >
-              {/* Project Thumbnail */}
-              <div
-                className={`h-48 bg-gradient-to-br ${project.gradient} relative overflow-hidden`}
-              >
-                <motion.div
-                  className="absolute inset-0 bg-black/20"
-                  whileHover={{
-                    scale: 1.1,
-                  }}
-                  transition={{
-                    duration: 0.3,
-                  }}
+              <div className="h-48 relative overflow-hidden">
+                <img
+                  src={project.image}
+                  alt={project.title}
+                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                 />
-                <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/40 backdrop-blur-sm">
-                  <div className="flex gap-3">
+                <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-black/50 backdrop-blur-sm">
+                  <a
+                    href={project.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
                     <motion.button
                       className="p-2 bg-white rounded-full text-black"
-                      whileHover={{
-                        scale: 1.1,
-                      }}
-                      whileTap={{
-                        scale: 0.9,
-                      }}
-                      title="View Code"
-                    >
-                      <Github className="w-5 h-5" />
-                    </motion.button>
-                    <motion.button
-                      className="p-2 bg-white rounded-full text-black"
-                      whileHover={{
-                        scale: 1.1,
-                      }}
-                      whileTap={{
-                        scale: 0.9,
-                      }}
+                      whileHover={{ scale: 1.1 }}
+                      whileTap={{ scale: 0.9 }}
                       title="Live Demo"
                     >
                       <ExternalLink className="w-5 h-5" />
                     </motion.button>
-                  </div>
+                  </a>
                 </div>
               </div>
-
-              {/* Project Content */}
               <div className="p-6">
                 <h3 className="text-xl font-bold text-white mb-2 group-hover:text-blue-400 transition-colors font-display">
                   {project.title}
                 </h3>
-                <p className="text-gray-400 text-sm mb-4 line-clamp-2 font-body">
+
+                <p className="text-gray-400 text-sm mb-4 font-body leading-relaxed whitespace-pre-line text-justify">
                   {project.description}
                 </p>
                 <div className="flex flex-wrap gap-2">

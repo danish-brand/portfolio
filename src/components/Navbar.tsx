@@ -44,7 +44,7 @@ export function Navbar() {
         <div className="md:hidden">
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="p-2 rounded-md bg-white text-blue-800 hover:bg-gray-200 focus:outline-none transition"
+            className="p-2 rounded-md bg-blue-600 text-white hover:bg-blue-700 focus:outline-none transition"
             aria-label="Toggle menu"
           >
             {isOpen ? <X className="w-6 h-6 " /> : <Menu className="w-6 h-6" />}
