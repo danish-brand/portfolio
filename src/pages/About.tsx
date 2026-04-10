@@ -144,7 +144,7 @@ export function About() {
       }} className="w-32 h-32 mx-auto mb-8 rounded-full p-1 bg-gradient-to-tr from-blue-500 to-cyan-400">
         <div className="w-full h-full rounded-full bg-[#0a0a0a] flex items-center justify-center">
           <span className="text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-br from-white to-gray-500">
-            QA
+            DA
           </span>
         </div>
       </motion.div>
@@ -174,7 +174,7 @@ export function About() {
         <h2 className="text-3xl font-bold text-white mb-6">My Story</h2>
         <div className="space-y-4 text-gray-400 leading-relaxed">
           <p>
-            Hi! I'm Qalbe Abbas, a passionate frontend developer who loves
+            Hi! I'm Danish, a passionate frontend developer who loves
             bringing ideas to life through code and design. My journey into
             web development started with a curiosity about how websites work,
             and it quickly became an obsession.

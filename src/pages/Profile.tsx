@@ -221,7 +221,7 @@ export function Profile() {
 
   const typewriterText = useTypewriter(
     [
-      "Hi, I'm Qalbe Abbas !",
+      "Hi, I'm Danish Nadeem !",
       'Frontend Developer..!',
     ],
     120,
